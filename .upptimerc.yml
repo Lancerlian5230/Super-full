@@ -1,6 +1,6 @@
 # Change these first
-owner: upptime # Your GitHub organization or username, where this repository lives
-repo: upptime # The name of this repository
+owner: Lancerlian5230 # Your GitHub organization or username, where this repository lives
+repo: Super-full # The name of this repository
 
 sites:
   - name: Google
@@ -31,6 +31,30 @@ status-website:
       href: /
     - title: GitHub
       href: https://github.com/$OWNER/$REPO
+
+
+owner: your-github-id
+repo: my-uptime
+
+sites:
+  - name: 官方網站
+    url: https://www.example.com
+
+  - name: API Server
+    url: https://api.example.com/health
+    expectedStatusCodes:
+      - 200
+
+status-website:
+  baseUrl: /my-uptime
+  name: My Service Status
+
+
+
+
+
+
+      
 
 # Upptime also supports notifications, assigning issues, and more
 # See https://upptime.js.org/docs/configuration
